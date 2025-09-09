@@ -29,3 +29,4 @@ The page includes:
 ---
 
 ## 📂 Project Structure
+# Midterm-Lab-Act-1
